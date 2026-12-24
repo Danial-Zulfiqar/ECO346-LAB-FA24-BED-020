@@ -1,0 +1,99 @@
+{
+  "k_country": 20,
+  "focus_iso3": "BHR",
+  "focus_name": "Bahrain",
+  "a3_check_units_with_value": 169,
+  "w2_continent_table": [
+    {
+      "CONTINENT": "Asia",
+      "Robinson share (%)": 21.91,
+      "Equal Earth share (%)": 23.14,
+      "Difference (pp)": -1.23
+    },
+    {
+      "CONTINENT": "Africa",
+      "Robinson share (%)": 19.25,
+      "Equal Earth share (%)": 22.18,
+      "Difference (pp)": -2.93
+    },
+    {
+      "CONTINENT": "North America",
+      "Robinson share (%)": 20.93,
+      "Equal Earth share (%)": 18.13,
+      "Difference (pp)": 2.8
+    },
+    {
+      "CONTINENT": "Europe",
+      "Robinson share (%)": 20.69,
+      "Equal Earth share (%)": 17.08,
+      "Difference (pp)": 3.61
+    },
+    {
+      "CONTINENT": "South America",
+      "Robinson share (%)": 11.52,
+      "Equal Earth share (%)": 13.15,
+      "Difference (pp)": -1.63
+    },
+    {
+      "CONTINENT": "Oceania",
+      "Robinson share (%)": 5.68,
+      "Equal Earth share (%)": 6.3,
+      "Difference (pp)": -0.62
+    },
+    {
+      "CONTINENT": "Seven seas (open ocean)",
+      "Robinson share (%)": 0.01,
+      "Equal Earth share (%)": 0.01,
+      "Difference (pp)": 0.0
+    }
+  ],
+  "w2_africa_share_robinson": 19.2,
+  "w2_europe_share_robinson": 20.7,
+  "w2_africa_share_equal_earth": 22.2,
+  "w2_europe_share_equal_earth": 17.1,
+  "w2_focus_has_map_unit": false,
+  "w2_country_used": "PAK",
+  "w2_area_robinson_km2": 793144,
+  "w2_area_equal_earth_km2": 874205,
+  "w2_ratio_raw_areas": 0.91,
+  "w2_ratio_of_map_shares": 0.93,
+  "k_district": 20,
+  "focus_district": "Mardan",
+  "focus_dist_code": 120,
+  "d2_focus_share": 10.4,
+  "d2_focus_households": 176,
+  "d2_breaks_5": [
+    7.49,
+    14.8,
+    23.03,
+    31.97,
+    58.78
+  ],
+  "d2_breaks_7": [
+    4.73,
+    10.44,
+    16.86,
+    23.87,
+    31.97,
+    41.1,
+    58.78
+  ],
+  "d2_counts_5": [
+    34,
+    44,
+    31,
+    12,
+    5
+  ],
+  "d2_counts_7": [
+    18,
+    37,
+    30,
+    25,
+    11,
+    3,
+    2
+  ],
+  "d2_focus_class_5": 2,
+  "d2_focus_class_7": 2
+}
